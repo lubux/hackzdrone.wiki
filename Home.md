@@ -1,9 +1,7 @@
-Project Stages:
+Additional Features possible:
 
-1.
+* Secure QR Codes with encryption / signing
 
-* Drone has 5m distance
-* Drone drives to you by distinctive feature
-* App sends signal by button
-* Latch opens
+* Authentification with Face / Biometrics
 
+* GPS localization helped by CV
